@@ -7,7 +7,7 @@ library(shiny)
 ui <- fluidPage(
 
     # Application title
-    titlePanel("How much time before you can enjoy your piping hot cup of coffee?"),
+    titlePanel("How long do you need to wait before enjoying your piping hot cup of coffee?"),
 
     #input ambient temperature
         numericInput(
